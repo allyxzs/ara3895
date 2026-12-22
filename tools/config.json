@@ -1,0 +1,33 @@
+{
+ "n": 3895,
+ "name": "Emergency Readiness Check",
+ "function": "accessibility evaluator for accessible emergency with a local checklist and exportable report",
+ "palette": "#e879f9",
+ "layout": "orbit",
+ "port": 38950,
+ "defaults": [
+  38.0,
+  23.0,
+  4.0,
+  24.0
+ ],
+ "result": [
+  60.53,
+  15.0,
+  360.0,
+  26.67
+ ],
+ "inputs": [
+  "Checklist items checked",
+  "Items passing",
+  "Critical barriers found",
+  "Minutes to fix one item"
+ ],
+ "outputs": [
+  "Pass rate (%)",
+  "Items to fix",
+  "Estimated fix time (min)",
+  "Critical share of failures (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M96 20 #e879f950 24 24 52 24 96 #e879f968 94 94 66 96 20Z M28 92 #e879f948 62 70 42 92 26\" fill=\"none\" stroke=\"#e879f9\" stroke-width=\"7\"/></svg>"
+}
